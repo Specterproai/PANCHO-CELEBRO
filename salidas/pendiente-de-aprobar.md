@@ -71,3 +71,4 @@ Marca con [x] lo que apruebas. Los agentes leen esta lista.
 - [ ] 2026-11-29 · marca-personal · 20-marca-guionista · Guion 3 "Prohibido decir «no te rindas nunca»" (tema toalla, CTA FOCO) · salidas/marca-personal/2026-11-29-guion.md
 - [ ] 2026-11-29 · marca-personal · 20-marca-guionista · Guion 4 "5 preguntas antes de montar otra empresa" (varias empresas, lista vacía) · salidas/marca-personal/2026-11-29-guion.md
 - [ ] 2026-11-29 · marca-personal · 20-marca-guionista · Guion 5 "5 señales de que aún no toca cerrar" (tema toalla, cuenta atrás, CTA FOCO) · salidas/marca-personal/2026-11-29-guion.md
+- [ ] 2026-11-30 · marca-personal · 18-marca-tendencias · Historia reactiva IVA anual autónomos (RDL 43/2026), solo hoy 30 nov, comprobar vigencia en BOE · salidas/marca-personal/2026-11-30-tendencias.md
