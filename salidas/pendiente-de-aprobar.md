@@ -79,3 +79,4 @@ Marca con [x] lo que apruebas. Los agentes leen esta lista.
 - [ ] 2026-11-30 · specter · 13-specter-guionista · Guion G2 anuncio corto "Para estudiar el asunto. Para sacarlo." (vs. bases de datos clásicas, despachos pequeños); sin [DATO]; usarlo en Meta Ads requiere OK aparte · salidas/specter/2026-11-30-guiones.md
 - [ ] 2026-11-30 · specter · 13-specter-guionista · Guion G3 teaser de dolor "Nadie se entera… hasta que se te escapa uno" (procuradores, margen de error cero); no necesita demo ni promete funciones · salidas/specter/2026-11-30-guiones.md
 - [ ] 2026-11-30 · marca-personal · 19-marca-analista · Parrilla 1–7 dic "dolor, solución, estrategia" (42 IG + 22 recomendados, todo sentado); sustituye a la del 30 nov · salidas/marca-personal/2026-11-30-semana-dolor-42-22.md
+- [ ] 2026-11-30 · lexlegal · M1-L06 · Post divulgativo lunes: facturas impagadas de clientes grandes (Ley de morosidad, impagados) · salidas/lexlegal/2026-11-30-09-M1.md
