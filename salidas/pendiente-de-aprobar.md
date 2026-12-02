@@ -91,3 +91,4 @@ Marca con [x] lo que apruebas. Los agentes leen esta lista.
 - [ ] 2026-12-02 · specter · 13-specter-guionista · Guion G1 explicativo "El calendario de la pared" (plazos y agenda, despacho pequeño); falta confirmar que el apartado de plazos se puede grabar [DATO] · salidas/specter/2026-12-02-guiones.md
 - [ ] 2026-12-02 · specter · 13-specter-guionista · Guion G2 anuncio corto "El chat se cierra. El expediente se queda." (vs. IA genérica, despacho mediano; demo de redactar con IA); usarlo en Meta Ads requiere OK aparte · salidas/specter/2026-12-02-guiones.md
 - [ ] 2026-12-02 · specter · 13-specter-guionista · Guion G3 teaser de dolor "¿Lo ha visto?" (procuradores); sin demo ni [DATO], no promete servicio el 15 dic; recomendado si solo se marca uno · salidas/specter/2026-12-02-guiones.md
+- [ ] 2026-12-02 · lexlegal · M1-L06 · Post divulgativo miércoles: qué reunir antes de reclamar una factura (impagados) · salidas/lexlegal/2026-12-02-09-M1.md
