@@ -12,3 +12,9 @@ Lo escribe cada domingo el agente de Aprendizajes (M4). Todos los agentes de la 
 - info@, formulario web y teléfono sin conectar: si entran leads por ahí, no llegan a los agentes.
 - Los anuncios A (distribución) y B (construcción) siguen sin aprobar, así que no hay test de sectores. 3 posts redactados (monitorio, burofax, prescripción) y 0 publicados por falta de OK.
 - Aprendizaje: primero medir (Meta Ads + info@), después comparar sectores. Sin eso, L19 y L20 no pueden funcionar.
+
+## Semana del 30 nov al 6 dic 2026
+- Tercera semana sin datos: 0 consultas de impagados en todas las pasadas de M1 (solo Gmail y Outlook de Pancho), 0 encargos y 0 cobros registrados. Qué sector y qué anuncio trae casos viables: sin respuesta.
+- Meta Ads sigue sin acceso (Windsor.ai solo tiene Instagram personal, TikTok y YouTube); info@, formulario web y teléfono sin conectar. Si la campaña de 30 €/día sigue activa, ~450 € en 15 días sin medir (estimación, no gasto real).
+- 6 posts de impagados en cola (monitorio, burofax, prescripción, Ley de morosidad, qué reunir antes de reclamar, concurso de acreedores) y 0 publicados; anuncios A/B sin aprobar.
+- Aprendizaje: el problema ya no es el sector ni el anuncio, es que no se mide. Hasta conectar Meta Ads e info@ (o pausar la campaña), no hay aprendizaje posible.
