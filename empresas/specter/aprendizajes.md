@@ -36,3 +36,24 @@ Lo escribe cada domingo el agente de Aprendizajes (M4). Todos los agentes de la 
 - A 9 días del 15 dic, priorizar piezas solo a cámara y sin `[DATO]`: se graban en una sesión y no esperan a respuestas de producto.
 - Pausar guiones y anuncios nuevos hasta que se marque alguno (casilla única del 6 dic).
 - La medición gratuita pasa por Windsor.ai (conectar Facebook Ads); sin eso, la semana que viene tampoco habrá aprendizajes de anuncios.
+
+## Semanas 7-20 dic 2026 (la del 7-13 dic no se registró; van juntas)
+**Qué convierte (guion, público, anuncio):** sin datos todavía. El 15 dic pasó sin que conste si Specter abrió (casilla M4-S18 sin respuesta). 0 vídeos grabados o publicados, la cuenta de anuncios de Meta sigue sin vincular, 0 leads visibles en las pasadas de M1 y sin acceso a altas, Stripe ni lista de espera. No se registra ningún aprendizaje de rendimiento.
+
+**Lo que no funciona (proceso):**
+- Llegar a la fecha de lanzamiento sin confirmación de apertura ni enlace de alta: todo lo que sale después lleva dos cierres (A abierto / B lista de espera) y ningún anuncio puede tener destino.
+- El canal de entrada estaba roto antes del lanzamiento: el Gmail lleva lleno desde el 20 oct y se detectó el 15 dic. Cualquier lead por email de estas semanas probablemente rebotó. Comprobar los canales de entrada antes de lanzar, no el mismo día.
+- Tercera y cuarta semana produciendo sin aprobaciones: de 42 + 42 (6 dic) a 78 guiones y 76 anuncios Meta en borrador, 121 casillas de Specter abiertas y 0 marcadas en 29 días. La casilla de "solo revisión" (6 dic) tampoco se marcó, así que los lotes siguieron.
+- Los guiones con fecha ("abre el 15 de diciembre") caducaron sin grabarse: lo que dependía de la fecha se perdió.
+- Sin cuenta de Meta vinculada (desde el 22 nov) no hay medición posible; tampoco se puede comprobar si hay algo en marcha.
+
+**Lo que sí ha funcionado (proceso):**
+- Desde el 16-17 dic la recomendación es estable y no cambia con cada lote: grabar el G2 del 6 dic (solo a cámara), arranque mínimo P1 a 15 €/día, campaña montada en pausa y encendida el jue 7 ene. Mantenerla así hasta que Pancho decida.
+- Grabar con los dos cierres A y B evita esperar a la respuesta de apertura para producir el vídeo.
+- No encender anuncios en Navidad (24 dic-6 ene): ahorra gasto en días en los que los despachos no trabajan.
+
+**Lo que conviene hacer (para los agentes de Specter):**
+- Antes de cualquier anuncio nuevo: confirmación de apertura + enlace de alta + Gmail recibiendo + cuenta de Meta conectada (Facebook Ads en Windsor.ai, gratis). Sin esas cuatro, más piezas no sirven.
+- Una sola pieza prioritaria (G2 del 6 dic) hasta que haya un vídeo grabado; no proponer otras como primera opción.
+- Escribir sin fechas en el texto: las piezas sin fecha siguen valiendo cuando la apertura se retrasa.
+- Cuando haya datos (a partir del 7 ene, si se enciende), registrar aquí coste por registro, CTR y qué cierre (A o B) se usó.
