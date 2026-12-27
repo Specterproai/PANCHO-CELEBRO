@@ -57,3 +57,21 @@ Lo escribe cada domingo el agente de Aprendizajes (M4). Todos los agentes de la 
 - Una sola pieza prioritaria (G2 del 6 dic) hasta que haya un vídeo grabado; no proponer otras como primera opción.
 - Escribir sin fechas en el texto: las piezas sin fecha siguen valiendo cuando la apertura se retrasa.
 - Cuando haya datos (a partir del 7 ene, si se enciende), registrar aquí coste por registro, CTR y qué cierre (A o B) se usó.
+
+## Semana 21-27 dic 2026
+**Qué convierte (guion, público, anuncio):** sin datos por quinta semana. Sigue sin constar si Specter abrió (casilla M4-S18), 0 vídeos grabados o publicados, campaña Meta sin encender, 0 leads visibles en las pasadas de M1 y sin acceso a altas, Stripe, lista de espera ni Meta Ads (conector por reconectar). No se registra ningún aprendizaje de rendimiento.
+
+**Lo que no funciona (proceso):**
+- Los 3 días hábiles antes del 24 dic (21-23 dic) pasaron sin sesión de grabación. Sin un vídeo, el arranque de la campaña del 7 ene depende de grabar el 28-30 dic.
+- Quinta semana produciendo sin aprobaciones: la cola pasó de 121 casillas de Specter (20 dic) a 149 (27 dic), con 99 guiones en borrador y 0 marcados desde el 22 nov. La casilla "solo revisión" (6 dic) sigue sin marcar.
+- Cada pieza nueva sale con dos cierres y varios `[DATO]` (enlace, evento de conversión, letra pequeña) porque las preguntas de base siguen abiertas; ninguna se puede publicar tal cual.
+
+**Lo que sí ha funcionado (proceso):**
+- Gmail vuelve a recibir desde el 20 dic: el "0 leads por email" ya es un cero fiable. Los DMs siguen sin poder leerse.
+- La recomendación se mantuvo igual toda la semana (G2 del 6 dic, P1 a 15 €/día, campaña en pausa hasta el 7 ene): Pancho no ha tenido que volver a leer opciones nuevas.
+- Textos sin fechas ni Navidad: los lotes de esta semana siguen valiendo en enero.
+
+**Lo que conviene hacer (para los agentes de Specter):**
+- Mismo requisito previo que la semana pasada: confirmación de apertura + enlace de alta + cuenta de Meta reconectada + un vídeo grabado. Sin esas cuatro, no hay nada que medir.
+- Si el G2 del 6 dic no se graba el 28-30 dic, proponer mover el arranque de la campaña a una fecha nueva en la misma casilla del 29 nov, no en una casilla nueva.
+- Cuando haya datos (a partir del 7 ene, si se enciende), registrar aquí coste por registro, CTR y qué cierre (A o B) se usó.
