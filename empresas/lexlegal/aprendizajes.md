@@ -26,3 +26,12 @@ Lo escribe cada domingo el agente de Aprendizajes (M4). Todos los agentes de la 
 - Meta Ads sin medir: el conector «meta ads» de Claude está caducado y Windsor.ai y Supermetrics no tienen la cuenta. Si la campaña sigue activa, son unos 870 € teóricos del 22 nov al 20 dic (estimación con el presupuesto, no gasto real).
 - La cola de contenido pasó de 6 a 9 posts de impagados y no se ha publicado ninguno. Monitorio y burofax necesitan además añadir el intento de negociación previa (LO 1/2025) antes de publicarse.
 - Aprendizaje: cada semana sin conectar Meta Ads e info@ (o sin pausar) son unos 210 € teóricos imposibles de atribuir a ningún sector o anuncio. Lo primero es medir; los anuncios A/B solo tienen sentido después.
+
+## Semana del 21 al 27 dic 2026
+- El domingo 27 dic no se generó M4. Esta entrada se escribió el lunes 28 dic.
+- No hubo entrada para la semana del 14 al 20 dic: la de «Semanas del 7 al 20 dic» la cubre.
+- Sexta semana sin datos: 0 consultas de impagados en todas las pasadas de M1, 0 encargos y 0 cobros registrados. Qué sector y qué anuncio traen casos viables: sigue sin respuesta.
+- Meta Ads sin medir: «meta ads» caducado y Windsor.ai sin la cuenta. Si la campaña sigue activa, son 210 € teóricos esta semana y 1.080 € teóricos del 22 nov al 27 dic (estimación con el presupuesto, no gasto real).
+- Cambio útil: el Gmail de Pancho vuelve a recibir correo, así que ya se puede reenviar info@ ahí. Formulario y teléfono siguen sin conectar.
+- La cola de contenido pasó de 9 a 12 posts de impagados y no se ha publicado ninguno. El de fin de año (23 dic) solo vale hasta el 31 dic.
+- Aprendizaje: sigue igual. Primero medir (Meta Ads + info@) o pausar; los anuncios A/B por sector solo tienen sentido después.
